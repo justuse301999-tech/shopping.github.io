@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌸</text></svg>">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blossoms: women’s and unisex style</title>
+<meta name="claude:search" content="Blossoms is a demo fashion and lifestyle storefront for women’s and unisex products, ages 5 to 55, priced for the US and UK. Visitors browse category menus, seasonal edits and filters, preview product views and follow links to Etsy. Ivory and deep green boutique design.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbfbf8;--card:#ecece6;--ink:#161a17;--muted:#656b66;--line:#d9dad3;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#121512;--card:#1f2520;--ink:#eeeee8;--muted:#a3aaa3;--line:#333a34;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#121512;--card:#1f2520;--ink:#eeeee8;--muted:#a3aaa3;--line:#333a34;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.65 Jost,system-ui,sans-serif}
+h1,h2,h3{font-family:"Bodoni Moda",Georgia,serif;font-weight:400;line-height:1.15;margin:0 0 .8rem}
+h1{font-size:clamp(2rem,5vw,3.4rem)}h2{font-size:1.7rem;margin-top:3rem}
+a{color:inherit}.wrap{max-width:1200px;margin:auto;padding:0 1rem}
+.strip{background:#1f3a2e;color:#f4f4ee;text-align:center;padding:.4rem;font-size:.9rem}
+header{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;padding-block:1rem}
+.logo{font:400 1.8rem "Bodoni Moda",Georgia,serif;text-decoration:none;margin-right:auto}
+button,select,input,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:0;padding:.45rem .8rem;max-width:100%}
+button{cursor:pointer}button[aria-pressed=true]{background:var(--ink);color:var(--bg)}:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+nav{display:flex;flex-wrap:wrap;gap:0 1.6rem;border-block:1px solid var(--line);padding:.6rem 0}nav a,nav button{border:0;padding:0;background:none;text-decoration:none;font-weight:400}
+.sub{display:flex;flex-wrap:wrap;gap:.5rem;padding:.8rem 0}.sub[hidden]{display:none}
+.edits{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin-top:1rem}
+.edit{min-height:380px;display:flex;flex-direction:column;justify-content:end;align-items:start;padding:2rem;background:#1f3a2e;color:#f4f4ee;text-decoration:none}
+.edit:nth-child(2){background:#40262f}.edit span{border-bottom:1px solid}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.6rem}
+.tiles a{aspect-ratio:1;background:var(--card);display:grid;place-items:center;text-decoration:none;font:1.15rem "Bodoni Moda",Georgia,serif}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(200px,44%),1fr));gap:2rem 1rem;margin:1.2rem 0}
+.item{display:flex;flex-direction:column}
+.pic{position:relative;aspect-ratio:4/5;background:var(--card);display:grid;place-items:center;color:var(--muted);font:italic 1rem "Bodoni Moda",Georgia,serif}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.pic{overflow:hidden;cursor:pointer}.pic>*{grid-area:1/1}.pic .shot{display:none}.pic .shot.on{display:block}.dots{position:absolute;bottom:.5rem;display:flex;gap:.35rem;visibility:hidden}.pic:hover .dots{visibility:visible}.dots i{width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.3}.dots i.on{opacity:1}
+.item h3{font:400 1rem Jost,sans-serif;margin:.5rem 0 0}.item small{color:var(--muted)}.item a{align-self:start;margin-top:auto}
+.row{display:flex;flex-wrap:wrap;gap:.5rem}
+article{border-bottom:1px solid var(--line);padding:1.5rem 0;max-width:44rem}
+footer{border-top:1px solid var(--line);margin-top:4rem;padding-block:2rem;color:var(--muted)}
+body,.item h3{font-family:Manrope,system-ui,sans-serif}body{font-weight:400}
+h1,h2,h3,.logo,.tiles a,.pic{font-family:Manrope,system-ui,sans-serif;font-style:normal}h1,h2,.logo{font-weight:800;letter-spacing:-.02em}
+.strip{background:#2447b8;color:#fff}.edits{gap:.5rem}.edit{min-height:300px;border-radius:10px;background:#24304f}.edit:nth-child(2){background:#3d5a52}
+button,select,input,textarea,.pic,.tiles a{border-radius:8px}.grid{gap:1.5rem .5rem}.tiles a{font-size:1rem;font-weight:600;text-align:center;padding:.5rem}
+</style>
+</head>
+<body>
+<div class="strip" id="strip"></div>
+<div class="wrap">
+<header>
+<a class="logo" href="#home">Blossoms <span aria-hidden="true">🌸</span></a>
+<input id="search" type="search" placeholder="Search the collection" aria-label="Search">
+<select id="region" aria-label="Country and currency"><option value="us">US ($)</option><option value="uk">UK (£)</option></select>
+</header>
+<nav id="menu"></nav><div class="sub" id="sub" hidden></div>
+<main>
+<section id="home">
+<div class="edits">
+<a class="edit" href="#party"><h1>Made personal</h1><span>Shop personalised gifts</span></a>
+<a class="edit" href="#cosy"><h1>Cosy season</h1><span>Shop sweatshirts and knits</span></a>
+</div>
+<h2>Shop by category</h2><div class="tiles" id="tiles"></div>
+<h2>Best sellers</h2><div class="grid" id="best"></div>
+<h2>New in</h2><div class="grid" id="newin"></div>
+<h2>Under <span id="cap"></span></h2><div class="grid" id="under"></div>
+</section>
+<section id="shop" hidden>
+<h2 id="title"></h2>
+<div class="row"><select id="age" aria-label="Age"></select><select id="fit" aria-label="Fit"><option value="">Women and unisex</option><option>Women</option><option>Unisex</option></select><select id="sort" aria-label="Sort"><option value="">Recommended</option><option value="1">Price: low to high</option><option value="-1">Price: high to low</option></select></div>
+<p id="count"></p><div class="grid" id="products"></div>
+</section>
+<section id="blog" hidden><h2>Blog</h2>
+<article><h3>Layering for changeable weather</h3><p>Start with breathable cotton, add a knit that comes off easily, and finish with a water-resistant jacket.</p></article>
+<article><h3>A school-to-weekend wardrobe</h3><p>Pick two base colours and let one accent appear in bags and accessories.</p></article>
+<article><h3>A simple gift guide</h3><p>Match the gift to what the person does, not only how old they are.</p></article>
+</section>
+</main>
+<footer><div class="row"><a href="#blog">Blog</a><a data-etsy target="_blank" rel="noopener">Our Etsy shop</a></div><p>Blossoms is a demo site. Products and prices are samples. Purchases happen on Etsy.</p></footer>
+</div>
+<script>
+// Your Etsy shop link. For a single listing, add its URL as an 8th value in that product's row.
+const ETSY="https://www.etsy.com/";
+const $=id=>document.getElementById(id);
+const AGES=["Kids 5–8","Tweens 9–12","Teens 13–17","Adults 18–34","Adults 35–55"];
+const CATS=["T-shirts","Sweatshirts and hoodies","Jewellery","Tote bags","Mugs","Home decor","Wall art and stickers","Hats and beanies"];
+// name, category, type, fit, ages, USD, GBP
+const P=[
+["Graphic tee","T-shirts","Graphic","Unisex","01234",24,19],
+["Embroidered flower tee","T-shirts","Embroidered","Women","234",28,23],
+["Embroidered sweatshirt","Sweatshirts and hoodies","Sweatshirts","Unisex","1234",42,34],
+["Cosy pullover hoodie","Sweatshirts and hoodies","Hoodies","Unisex","01234",46,37],
+["Name necklace","Jewellery","Necklaces","Women","1234",32,26],
+["Dainty hoop earrings","Jewellery","Earrings","Women","234",18,15],
+["Embroidered canvas tote","Tote bags","Embroidered","Unisex","234",24,19],
+["Personalised name tote","Tote bags","Personalised","Unisex","1234",26,21],
+["Floral ceramic mug","Mugs","Ceramic","Unisex","34",18,15],
+["Personalised name mug","Mugs","Personalised","Unisex","01234",20,16],
+["Soft throw cushion cover","Home decor","Cushions","Unisex","34",25,20],
+["Scented soy candle","Home decor","Candles","Unisex","34",22,18],
+["Botanical art print","Wall art and stickers","Prints","Unisex","234",16,13],
+["Sticker pack","Wall art and stickers","Stickers","Unisex","0123",8,6],
+["Ribbed knit beanie","Hats and beanies","Beanies","Unisex","01234",22,18],
+["Embroidered cap","Hats and beanies","Caps","Unisex","1234",24,19]];
+const EDITS={party:["Personalised gifts",[4,7,9,1]],cosy:["Cosy layers",[2,3,14,10]]};
+// To use real photos, make the 9th value of a product's row a list of data: URIs.
+const shots=p=>p[8]?p[8].map(src=>`<img class="shot" src="${src}" alt="${p[0]}">`):["Front photo","Back photo","Detail photo"].map(t=>`<span class="shot">${t}</span>`);
+const gallery=p=>{const s=shots(p);return `<div class="pic">${s.join("").replace('class="shot"','class="shot on"')}${s.length>1?`<span class="dots">${s.map((x,i)=>`<i class="${i?"":"on"}"></i>`).join("")}</span>`:""}</div>`};
+let timer;
+const show=(pic,n)=>{pic.querySelectorAll(".shot").forEach((x,i)=>x.classList.toggle("on",i==n));pic.querySelectorAll("i").forEach((x,i)=>x.classList.toggle("on",i==n))};
+const next=pic=>{const all=[...pic.querySelectorAll(".shot")];show(pic,(all.findIndex(x=>x.classList.contains("on"))+1)%all.length)};
+document.addEventListener("pointerover",e=>{const pic=e.target.closest(".pic");if(!pic||e.pointerType!="mouse"||pic.contains(e.relatedTarget))return;clearInterval(timer);next(pic);timer=setInterval(()=>next(pic),1000)});
+document.addEventListener("pointerout",e=>{const pic=e.target.closest(".pic");if(!pic||e.pointerType!="mouse"||pic.contains(e.relatedTarget))return;clearInterval(timer);show(pic,0)});
+document.addEventListener("pointerup",e=>{const pic=e.target.closest(".pic");if(pic&&e.pointerType!="mouse")next(pic)});
+let region="us",view="home",type="";
+const price=p=>p[region=="us"?5:6];
+const money=n=>(region=="us"?"$":"£")+n;
+const card=p=>`<div class="item">${gallery(p)}<h3>${p[0]}</h3><small>${p[3]}</small><span>${money(price(p))}</span><a href="${p[7]||ETSY}" target="_blank" rel="noopener">View on Etsy</a></div>`;
+function render(){
+ const cap=region=="us"?30:25,q=$("search").value.trim().toLowerCase();
+ $("strip").textContent=region=="us"?"Shopping in the United States, prices in US dollars":"Shopping in the United Kingdom, prices in pounds sterling";
+ $("cap").textContent=money(cap);
+ // Choose your best sellers by position in the product list, starting at 0.
+ $("best").innerHTML=[0,2,4,6].map(i=>card(P[i])).join("");
+ $("newin").innerHTML=P.slice(-4).reverse().map(card).join("");
+ $("under").innerHTML=P.filter(p=>price(p)<cap).slice(0,4).map(card).join("");
+ const a=$("age").value,f=$("fit").value,s=+$("sort").value,c=CATS[view.slice(1)];
+ let list=P.filter((p,i)=>(!c||p[1]==c)&&(!type||p[2]==type)&&(!EDITS[view]||EDITS[view][1].includes(i))&&(a===""||p[4].includes(a))&&(!f||p[3]==f)&&(!q||(p[0]+p[1]+p[2]).toLowerCase().includes(q)));
+ if(s)list.sort((x,y)=>(price(x)-price(y))*s);
+ $("title").textContent=c||EDITS[view]?.[0]||(view=="new"?"New in":"All products");
+ if(view=="new"&&!s)list.reverse();
+ $("count").textContent=list.length+(list.length==1?" item":" items");
+ $("products").innerHTML=list.map(card).join("")||"<p>No matches. Try fewer filters.</p>";
+ $("sub").hidden=!c;
+ $("sub").innerHTML=c?["",...new Set(P.filter(p=>p[1]==c).map(p=>p[2]))].map(t=>`<button data-type="${t}" aria-pressed="${t==type}">${t||"View all"}</button>`).join(""):"";
+}
+function route(){
+ view=location.hash.slice(1)||"home";type="";
+ const page=["home","blog"].includes(view)?view:"shop";
+ document.querySelectorAll("main>section").forEach(s=>s.hidden=s.id!=page);
+ render();scrollTo(0,0);
+}
+const link=(h,t)=>`<a href="#${h}">${t}</a>`;
+$("menu").innerHTML=link("new","New in")+CATS.map((c,i)=>link("c"+i,c)).join("")+link("blog","Blog");
+$("tiles").innerHTML=CATS.map((c,i)=>link("c"+i,c)).join("");
+$("age").innerHTML='<option value="">All ages</option>'+AGES.map((a,i)=>`<option value="${i}">${a}</option>`).join("");
+document.querySelectorAll("[data-etsy]").forEach(a=>a.href=ETSY);
+document.addEventListener("click",e=>{
+ const d=e.target.dataset;
+ if(d.type!==undefined)type=d.type;
+ else return;
+ render();
+});
+["age","fit","sort"].forEach(i=>$(i).onchange=render);
+$("search").oninput=()=>{if($("search").value&&["home","blog"].includes(view))location.hash="all";else render()};
+$("region").onchange=e=>{region=e.target.value;render()};
+addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
